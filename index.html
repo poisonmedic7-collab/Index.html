@@ -27,7 +27,26 @@
       --danger:#FF6A6A;
       --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
       --sans: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
-    }
+    } /* === POISON MEDIC watermark emblem === */
+body::before{
+  content:"";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+
+  background:
+    radial-gradient(circle at center, rgba(0,0,0,0.10), rgba(0,0,0,0.85)),
+    url("bbf0c3a2-42cf-4a92-bad5-6235e48d54af.png");
+
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: min(70vmin, 520px);
+  background-attachment: fixed;
+  opacity: 0.14;
+  filter: blur(0.2px);
+  pointer-events: none;
+}
+
 
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
